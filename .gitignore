@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+out/
+*.dem.txt
+!examples/*.dem.txt
+.DS_Store
